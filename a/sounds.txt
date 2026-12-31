@@ -1,4 +1,4 @@
-Звуки на этом сайте
+Звуки и модели на этом сайте
 
 Лев: "Lion raring-sound1TamilNadu178.ogg", த*உழவன், общественное достояние, Wikimedia Commons
 Слон: "Elephant voice - trumpeting.ogg", தகவலுழவன், CC0, Wikimedia Commons
@@ -9,3 +9,8 @@
 Океан, сверчки, птицы, самолёт, мотор, салют: записи с Freesound под CC0 (monotraum 208810, FreethinkerAnon 129678, dwareing 187769, zolopher 74361, ReadeOnly 186936, soundmary 117615), взяты из набора ESC-50, K. J. Piczak
 Леопард, носорог, буйвол, бумага и музыка сделаны для этого сайта. Мелодия на Новый год: "Jingle Bells", J. Pierpont, 1857, общественное достояние
 CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+
+Объёмные модели на карте
+
+Слоны, львы, леопард, жирафы, зебры, гну, носороги, буйволы, акации, баобабы и пальмы: модели, анимация и текстуры из игры 0 A.D., Wildfire Games, CC BY-SA 3.0 (http://www.wildfiregames.com/, http://creativecommons.org/licenses/by-sa/3.0/). Изменено: другой формат файлов и цвет, окрас леопарда, рога и тело буйвола. Изменённые модели и текстуры (z3.bin, z3.webp) распространяются под той же лицензией CC BY-SA 3.0
+Джип, лодки, самолёт, палатка, фламинго, птицы, дельфины и черепахи сделаны для этого сайта
